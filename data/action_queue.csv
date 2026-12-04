@@ -1,9 +1,8 @@
 Display Name,Yahoo Ticker,Coordination Priority,Portfolio Bucket,Theme,Weight %,Day Change %,Day P&L,Current Value,Suggested Discussion
-India Nippon Electricals,INDNIPPON.NS,High,Positive momentum,Auto Components,2.977185245146131,11.930740158279217,13780.0048828125,129280.0048828125,Strong daily move; watch whether it follows through or simply retraces.
-Sansera Engineering,SANSERA.NS,Medium,Core exposure,Auto Components,5.760927149368066,0.7450364170764612,1850.0,250160.009765625,Meaningful exposure; keep the thesis and technical structure under review.
-Kwality Pharmaceuticals,KPL.NS,Medium,Core exposure,Pharma,5.657941441870496,-1.6972740648631635,-4241.9970703125,245688.0029296875,Meaningful exposure; keep the thesis and technical structure under review.
-Jammu & Kashmir Bank,J&KBANK.NS,Medium,Event watch,Banking,2.0520192498597285,-3.0550348325507515,-2808.0047607421875,89105.99670410156,Sharp daily weakness; check whether this is event-driven or part of wider sector pressure.
-Fermenta Biotech,FERMENTA.NS,Medium,Positive momentum,Biotechnology,2.0030597092201896,4.480479014170413,3729.998779296875,86979.99877929688,Strong daily move; watch whether it follows through or simply retraces.
-R R Kabel,RRKABEL.NS,Medium,Monitor,Electricals,1.96506191011008,-2.779995906882482,-2440.00244140625,85329.99877929688,No urgent action; monitor with the rest of the portfolio.
-Rain Industries,RAIN.NS,Medium,Event watch,Materials,1.821361086343323,-3.200545174175795,-2615.0054931640625,79089.99633789062,Sharp daily weakness; check whether this is event-driven or part of wider sector pressure.
-BLS E-Services,BLSE.NS,Medium,Monitor,Digital Services,1.0157847921409824,-2.654922328577791,-1202.9983520507812,44108.99963378906,No urgent action; monitor with the rest of the portfolio.
+Paras Defence and Space Technologies,PARAS.NS,High,Positive momentum,Defence,3.5403370214251764,7.193239628733705,10300.0,153490.00244140625,Strong daily move; watch whether it follows through or simply retraces.
+Vadilal Industries,VADILALIND.NS,High,Event watch,Consumer Staples,3.361117353288317,-7.172888266021149,-11260.0,145720.0,Sharp daily weakness; check whether this is event-driven or part of wider sector pressure.
+Kwality Pharmaceuticals,KPL.NS,Medium,Core exposure,Pharma,5.902068830512045,0.1997086511428936,510.0,255882.01171875,Meaningful exposure; keep the thesis and technical structure under review.
+Sansera Engineering,SANSERA.NS,Medium,Core exposure,Auto Components,5.784964687092933,0.25783302366824135,644.9951171875,250805.0048828125,Meaningful exposure; keep the thesis and technical structure under review.
+Karnataka Bank,KTKBANK.NS,Medium,Event watch,Banking,3.6178374785746965,-4.213736730677486,-6899.993896484375,156850.00610351562,Sharp daily weakness; check whether this is event-driven or part of wider sector pressure.
+India Nippon Electricals,INDNIPPON.NS,Medium,Event watch,Auto Components,2.8525210449455147,-4.339425706790667,-5610.009765625,123669.9951171875,Sharp daily weakness; check whether this is event-driven or part of wider sector pressure.
+JBM Auto,JAYBARMARU.NS,Medium,Monitor,Auto Components,2.38157950112963,3.643752368569997,3629.9972534179688,103252.49862670898,No urgent action; monitor with the rest of the portfolio.
