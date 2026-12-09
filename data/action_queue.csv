@@ -1,12 +1,15 @@
 Display Name,Yahoo Ticker,Coordination Priority,Portfolio Bucket,Theme,Weight %,Day Change %,Day P&L,Current Value,Suggested Discussion
-Avalon Technologies,AVALON.NS,High,Positive momentum,Electronics Manufacturing,2.530559102076244,8.401350201122803,8595.001220703136,110900.0,Strong daily move; watch whether it follows through or simply retraces.
-Himadri Speciality Chemical,HSCL.NS,High,Positive momentum,Specialty Chemicals,2.1019156214659063,8.882974394669763,7514.996337890625,92114.99633789062,Strong daily move; watch whether it follows through or simply retraces.
-R R Kabel,RRKABEL.NS,High,Positive momentum,Electricals,2.0462388411062866,8.532526475037816,7050.0,89675.0,Strong daily move; watch whether it follows through or simply retraces.
-Sansera Engineering,SANSERA.NS,Medium,Core exposure,Auto Components,5.918861143147571,1.075472586622439,2759.9853515625,259389.990234375,Meaningful exposure; keep the thesis and technical structure under review.
-Kwality Pharmaceuticals,KPL.NS,Medium,Core exposure,Pharma,5.725452585309864,-0.5469809159352468,-1380.0,250913.994140625,Meaningful exposure; keep the thesis and technical structure under review.
-Shilpa Medicare,SHILPAMED.NS,Medium,Monitor,Pharma,4.1949322948946755,2.5549508787176434,4580.0048828125,183840.00244140625,No urgent action; monitor with the rest of the portfolio.
-Jammu & Kashmir Bank,J&KBANK.NS,Medium,Monitor,Banking,1.9427573731612913,-2.701592526290131,-2364.00146484375,85139.99633789062,No urgent action; monitor with the rest of the portfolio.
-Monarch Networth Capital,MONARCH.NS,Medium,Event watch,Capital Markets,1.4489675652104732,-3.8170269223092412,-2520.001220703125,63500.0,Sharp daily weakness; check whether this is event-driven or part of wider sector pressure.
-Titan Biotech,TITANBIO.NS,Medium,Monitor,Biotechnology,1.3018460368620466,-2.6988968937570634,-1582.4981689453125,57052.500915527344,No urgent action; monitor with the rest of the portfolio.
-BLS E-Services,BLSE.NS,Medium,Monitor,Digital Services,1.0445572699331735,3.1361943125092884,1391.9998168945312,45776.99890136719,No urgent action; monitor with the rest of the portfolio.
-Thangamayil Jewellery,THANGAMAYL.NS,Medium,Monitor,Jewellery,0.8640410588860972,3.626063776550237,1325.0,37866.0009765625,No urgent action; monitor with the rest of the portfolio.
+Tanfac Industries,TANFACIND.NS,High,Positive momentum,Specialty Chemicals,3.878256141250478,5.661109570925693,9191.25,171548.99780273438,Strong daily move; watch whether it follows through or simply retraces.
+Ind-Swift Laboratories,INDSWFTLAB.NS,High,Positive momentum,Pharma,3.1704449322565305,10.61681419797651,13459.99755859375,140240.00244140625,Strong daily move; watch whether it follows through or simply retraces.
+JBM Auto,JAYBARMARU.NS,High,Event watch,Auto Components,2.1258754812015246,-5.1875438254581185,-5145.006179809581,94034.99794006346,Sharp daily weakness; check whether this is event-driven or part of wider sector pressure.
+Sansera Engineering,SANSERA.NS,Medium,Core exposure,Auto Components,6.094696259598062,3.9323028582497255,10200.0,269589.990234375,Meaningful exposure; keep the thesis and technical structure under review.
+Kwality Pharmaceuticals,KPL.NS,Medium,Core exposure,Pharma,5.908096127844805,4.153619153226251,10422.01171875,261336.005859375,Strong daily move; watch whether it follows through or simply retraces.
+Shilpa Medicare,SHILPAMED.NS,Medium,Event watch,Pharma,4.026808514131272,-3.1114051611492166,-5720.00732421875,178119.9951171875,Sharp daily weakness; check whether this is event-driven or part of wider sector pressure.
+Paras Defence and Space Technologies,PARAS.NS,Medium,Monitor,Defence,3.44625374215505,2.6532002972432744,3940.00244140625,152440.00244140625,No urgent action; monitor with the rest of the portfolio.
+FSN E-Commerce Ventures (Nykaa),NYKAA.NS,Medium,Monitor,Consumer Internet,3.1040698547771353,2.969762467942738,3960.0,137303.99780273438,No urgent action; monitor with the rest of the portfolio.
+Azad Engineering,AZAD.NS,Medium,Positive momentum,Industrials / Aerospace,3.0633995190181587,4.2306063562381535,5500.0,135505.0048828125,Strong daily move; watch whether it follows through or simply retraces.
+Samvardhana Motherson International,MOTHERSON.NS,Medium,Monitor,Auto Components,2.879037096053498,2.9090927586411075,3600.0022888183594,127350.00228881836,No urgent action; monitor with the rest of the portfolio.
+Arvind,ARVIND.NS,Medium,Positive momentum,Textiles / Apparel,2.3947892278092486,4.611897527961584,4670.007324218739,105930.0048828125,Strong daily move; watch whether it follows through or simply retraces.
+R R Kabel,RRKABEL.NS,Medium,Event watch,Electricals,1.9575643870880426,-3.4401980023348155,-3084.99755859375,86590.00244140625,Sharp daily weakness; check whether this is event-driven or part of wider sector pressure.
+BLS E-Services,BLSE.NS,Medium,Positive momentum,Digital Services,1.0863701594129689,4.974111357263267,2276.9989013671875,48053.997802734375,Strong daily move; watch whether it follows through or simply retraces.
+Thangamayil Jewellery,THANGAMAYL.NS,Medium,Monitor,Jewellery,0.8337564679555234,-2.6039215949230976,-986.0009765625,36880.0,No urgent action; monitor with the rest of the portfolio.
