@@ -1,13 +1,9 @@
 Display Name,Yahoo Ticker,Coordination Priority,Portfolio Bucket,Theme,Weight %,Day Change %,Day P&L,Current Value,Suggested Discussion
-Shilpa Medicare,SHILPAMED.NS,High,Positive momentum,Pharma,4.389606527672528,6.719494310902285,12039.990234375022,191219.99511718753,Strong daily move; watch whether it follows through or simply retraces.
-Sansera Engineering,SANSERA.NS,Medium,Core exposure,Auto Components,6.120244059690555,-1.3304694777014348,-3594.9951171875,266610.009765625,Meaningful exposure; keep the thesis and technical structure under review.
-Kwality Pharmaceuticals,KPL.NS,Medium,Core exposure,Pharma,5.709656396546661,-0.5470057075087409,-1368.017578125,248723.994140625,Meaningful exposure; keep the thesis and technical structure under review.
-Ind-Swift Laboratories,INDSWFTLAB.NS,Medium,Event watch,Pharma,2.8961027243775748,-3.9585871624887248,-5200.0,126159.99755859375,Sharp daily weakness; check whether this is event-driven or part of wider sector pressure.
-India Nippon Electricals,INDNIPPON.NS,Medium,Monitor,Auto Components,2.664249220237894,-2.568836202170255,-3059.99755859375,116059.99755859375,No urgent action; monitor with the rest of the portfolio.
-Avalon Technologies,AVALON.NS,Medium,Monitor,Electronics Manufacturing,2.5220381978568907,3.6266812877785215,3845.00732421875,109865.00244140625,No urgent action; monitor with the rest of the portfolio.
-Arvind,ARVIND.NS,Medium,Monitor,Textiles / Apparel,2.4787665850593954,3.458857846617369,3610.009765625,107980.0048828125,No urgent action; monitor with the rest of the portfolio.
-Rain Industries,RAIN.NS,Medium,Event watch,Materials,1.7778113423110382,-3.0118958362614356,-2404.998779296875,77444.99969482422,Sharp daily weakness; check whether this is event-driven or part of wider sector pressure.
-Monarch Networth Capital,MONARCH.NS,Medium,Monitor,Capital Markets,1.4682524315569676,2.5328611898294273,1579.998779296875,63959.99755859375,No urgent action; monitor with the rest of the portfolio.
-Titan Biotech,TITANBIO.NS,Medium,Monitor,Biotechnology,1.2320373408554663,-2.6791802711926604,-1477.5009155273438,53669.99816894531,No urgent action; monitor with the rest of the portfolio.
-Equitas Small Finance Bank,EQUITASBNK.NS,Medium,Monitor,Banking,1.1044031906606118,-2.6901255123395362,-1329.9980163574148,48110.00061035156,No urgent action; monitor with the rest of the portfolio.
-Thangamayil Jewellery,THANGAMAYL.NS,Medium,Event watch,Jewellery,0.8125432533611455,-3.14936533924538,-1150.99853515625,35396.0009765625,Sharp daily weakness; check whether this is event-driven or part of wider sector pressure.
+Sansera Engineering,SANSERA.NS,Medium,Core exposure,Auto Components,6.225728941118863,1.5171955174314133,4044.9951171875,270655.0048828125,Meaningful exposure; keep the thesis and technical structure under review.
+Kwality Pharmaceuticals,KPL.NS,Medium,Core exposure,Pharma,5.60712380161845,-1.994981259229478,-4961.9970703125,243761.9970703125,Meaningful exposure; keep the thesis and technical structure under review.
+Paras Defence and Space Technologies,PARAS.NS,Medium,Event watch,Defence,3.3187939842923573,-3.36882510081572,-5029.99267578125,144280.0048828125,Sharp daily weakness; check whether this is event-driven or part of wider sector pressure.
+Avalon Technologies,AVALON.NS,Medium,Monitor,Electronics Manufacturing,2.452176579754762,-2.967275734902375,-3259.99755859375,106605.0048828125,No urgent action; monitor with the rest of the portfolio.
+JBM Auto,JAYBARMARU.NS,Medium,Event watch,Auto Components,2.0584894846374633,-3.31415918152258,-3067.502975463867,89489.99977111816,Sharp daily weakness; check whether this is event-driven or part of wider sector pressure.
+Fermenta Biotech,FERMENTA.NS,Medium,Monitor,Biotechnology,1.9411770374171953,-2.608191065890064,-2259.9975585937386,84390.00244140626,No urgent action; monitor with the rest of the portfolio.
+Rain Industries,RAIN.NS,Medium,Event watch,Materials,1.7067819183008135,-4.190073935527305,-3245.0027465820312,74199.99694824219,Sharp daily weakness; check whether this is event-driven or part of wider sector pressure.
+Titan Biotech,TITANBIO.NS,Medium,Monitor,Biotechnology,1.2666300776184372,2.5992226461248658,1395.0027465820312,55065.000915527344,No urgent action; monitor with the rest of the portfolio.
