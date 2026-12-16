@@ -1,9 +1,12 @@
 Display Name,Yahoo Ticker,Coordination Priority,Portfolio Bucket,Theme,Weight %,Day Change %,Day P&L,Current Value,Suggested Discussion
-Sansera Engineering,SANSERA.NS,Medium,Core exposure,Auto Components,6.225728941118863,1.5171955174314133,4044.9951171875,270655.0048828125,Meaningful exposure; keep the thesis and technical structure under review.
-Kwality Pharmaceuticals,KPL.NS,Medium,Core exposure,Pharma,5.60712380161845,-1.994981259229478,-4961.9970703125,243761.9970703125,Meaningful exposure; keep the thesis and technical structure under review.
-Paras Defence and Space Technologies,PARAS.NS,Medium,Event watch,Defence,3.3187939842923573,-3.36882510081572,-5029.99267578125,144280.0048828125,Sharp daily weakness; check whether this is event-driven or part of wider sector pressure.
-Avalon Technologies,AVALON.NS,Medium,Monitor,Electronics Manufacturing,2.452176579754762,-2.967275734902375,-3259.99755859375,106605.0048828125,No urgent action; monitor with the rest of the portfolio.
-JBM Auto,JAYBARMARU.NS,Medium,Event watch,Auto Components,2.0584894846374633,-3.31415918152258,-3067.502975463867,89489.99977111816,Sharp daily weakness; check whether this is event-driven or part of wider sector pressure.
-Fermenta Biotech,FERMENTA.NS,Medium,Monitor,Biotechnology,1.9411770374171953,-2.608191065890064,-2259.9975585937386,84390.00244140626,No urgent action; monitor with the rest of the portfolio.
-Rain Industries,RAIN.NS,Medium,Event watch,Materials,1.7067819183008135,-4.190073935527305,-3245.0027465820312,74199.99694824219,Sharp daily weakness; check whether this is event-driven or part of wider sector pressure.
-Titan Biotech,TITANBIO.NS,Medium,Monitor,Biotechnology,1.2666300776184372,2.5992226461248658,1395.0027465820312,55065.000915527344,No urgent action; monitor with the rest of the portfolio.
+Paras Defence and Space Technologies,PARAS.NS,High,Positive momentum,Defence,3.5181963367914646,5.0873232506033705,7339.990234375,151619.9951171875,Strong daily move; watch whether it follows through or simply retraces.
+Sansera Engineering,SANSERA.NS,Medium,Core exposure,Auto Components,6.11623694535683,-2.612179708351836,-7069.9951171875,263585.009765625,Meaningful exposure; keep the thesis and technical structure under review.
+Kwality Pharmaceuticals,KPL.NS,Medium,Core exposure,Pharma,5.505483062394802,-2.6657161525523443,-6498.0029296875,237263.994140625,Meaningful exposure; keep the thesis and technical structure under review.
+Tanfac Industries,TANFACIND.NS,Medium,Monitor,Specialty Chemicals,3.7160341407922153,-2.6266826835241397,-4320.0,160146.00219726562,No urgent action; monitor with the rest of the portfolio.
+Karnataka Bank,KTKBANK.NS,Medium,Event watch,Banking,3.4753848558186777,-4.113318295317747,-6425.0030517578125,149774.99389648438,Sharp daily weakness; check whether this is event-driven or part of wider sector pressure.
+India Nippon Electricals,INDNIPPON.NS,Medium,Event watch,Auto Components,2.5814493805090604,-3.395274089515621,-3909.99755859375,111250.0,Sharp daily weakness; check whether this is event-driven or part of wider sector pressure.
+Jammu & Kashmir Bank,J&KBANK.NS,Medium,Monitor,Banking,2.049798370857747,3.2758124641703246,2801.9989013671875,88337.99743652344,No urgent action; monitor with the rest of the portfolio.
+Fermenta Biotech,FERMENTA.NS,Medium,Monitor,Biotechnology,2.0217679224500773,3.246825759713712,2739.9963378906136,87129.99877929688,No urgent action; monitor with the rest of the portfolio.
+Himadri Speciality Chemical,HSCL.NS,Medium,Monitor,Specialty Chemicals,1.9893402632603867,-2.954414475493028,-2610.003662109375,85732.49816894531,No urgent action; monitor with the rest of the portfolio.
+Rain Industries,RAIN.NS,Medium,Monitor,Materials,1.676607801335008,-2.6212934970616497,-1944.9996948242188,72254.99725341797,No urgent action; monitor with the rest of the portfolio.
+BLS E-Services,BLSE.NS,Medium,Monitor,Digital Services,1.1853551389534367,3.2938989837656196,1628.997802734375,51083.99963378906,No urgent action; monitor with the rest of the portfolio.
