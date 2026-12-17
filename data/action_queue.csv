@@ -1,11 +1,12 @@
 Display Name,Yahoo Ticker,Coordination Priority,Portfolio Bucket,Theme,Weight %,Day Change %,Day P&L,Current Value,Suggested Discussion
-Ind-Swift Laboratories,INDSWFTLAB.NS,High,Positive momentum,Pharma,3.031564339315265,6.767036905765655,8359.99755859375,131900.0,Strong daily move; watch whether it follows through or simply retraces.
-Titan Biotech,TITANBIO.NS,High,Event watch,Biotechnology,1.1637276410873394,-5.870055201413038,-3157.5027465820312,50632.49816894531,Sharp daily weakness; check whether this is event-driven or part of wider sector pressure.
-Sansera Engineering,SANSERA.NS,Medium,Core exposure,Auto Components,6.053360560023942,-0.07967439643541407,-210.009765625,263375.0,Meaningful exposure; keep the thesis and technical structure under review.
-Kwality Pharmaceuticals,KPL.NS,Medium,Core exposure,Pharma,5.664635676440208,3.8767018196083303,9198.017578125,246462.01171875,Meaningful exposure; keep the thesis and technical structure under review.
-Anand Rathi Wealth,ANANDRATHI.NS,Medium,Positive momentum,Wealth Management,3.4552939672355723,4.053160201671502,5856.005859375,150336.005859375,Strong daily move; watch whether it follows through or simply retraces.
-Avalon Technologies,AVALON.NS,Medium,Monitor,Electronics Manufacturing,2.466162650557452,2.659782828821955,2780.0048828125,107300.0,No urgent action; monitor with the rest of the portfolio.
-Fermenta Biotech,FERMENTA.NS,Medium,Positive momentum,Biotechnology,2.095893551959357,4.659708159061848,4060.0036621093864,91190.00244140626,Strong daily move; watch whether it follows through or simply retraces.
-Jammu & Kashmir Bank,J&KBANK.NS,Medium,Event watch,Banking,1.9647019338417857,-3.2330331080391295,-2855.9967041015625,85482.00073242188,Sharp daily weakness; check whether this is event-driven or part of wider sector pressure.
-BLS E-Services,BLSE.NS,Medium,Monitor,Digital Services,1.2182337344951797,3.758511828966782,1919.9981689453125,53003.997802734375,No urgent action; monitor with the rest of the portfolio.
-Thangamayil Jewellery,THANGAMAYL.NS,Medium,Monitor,Jewellery,0.8239925404799364,3.2188422323561117,1118.00048828125,35851.0009765625,No urgent action; monitor with the rest of the portfolio.
+Ind-Swift Laboratories,INDSWFTLAB.NS,High,Positive momentum,Pharma,3.039234180071354,7.2365244169769305,8940.00244140625,132480.0048828125,Strong daily move; watch whether it follows through or simply retraces.
+Fermenta Biotech,FERMENTA.NS,High,Positive momentum,Biotechnology,2.1580672742442406,7.96511251995482,6940.00244140625,94070.00122070312,Strong daily move; watch whether it follows through or simply retraces.
+Sansera Engineering,SANSERA.NS,Medium,Core exposure,Auto Components,6.019509340555297,-0.4533715829714957,-1195.01953125,262389.990234375,Meaningful exposure; keep the thesis and technical structure under review.
+Kwality Pharmaceuticals,KPL.NS,Medium,Core exposure,Pharma,5.681220287901903,4.374873666607759,10380.0,247643.994140625,Strong daily move; watch whether it follows through or simply retraces.
+Shilpa Medicare,SHILPAMED.NS,Medium,Monitor,Pharma,4.5625217866444965,2.615967900565064,5070.007324218727,198880.00488281247,No urgent action; monitor with the rest of the portfolio.
+Anand Rathi Wealth,ANANDRATHI.NS,Medium,Positive momentum,Wealth Management,3.448044085360596,4.028239202657802,5820.0,150300.0,Strong daily move; watch whether it follows through or simply retraces.
+Avalon Technologies,AVALON.NS,Medium,Monitor,Electronics Manufacturing,2.472245371104198,3.104676115398264,3245.00732421875,107765.00244140625,No urgent action; monitor with the rest of the portfolio.
+Jammu & Kashmir Bank,J&KBANK.NS,Medium,Event watch,Banking,1.9527904093970256,-3.640562905585265,-3216.0003662109375,85121.9970703125,Sharp daily weakness; check whether this is event-driven or part of wider sector pressure.
+BLS E-Services,BLSE.NS,Medium,Positive momentum,Digital Services,1.2274624424535991,4.739257330321234,2421.002197265625,53505.00183105469,Strong daily move; watch whether it follows through or simply retraces.
+Titan Biotech,TITANBIO.NS,Medium,Event watch,Biotechnology,1.1861685013115562,-3.8761833965144765,-2084.9990844726562,51705.00183105469,Sharp daily weakness; check whether this is event-driven or part of wider sector pressure.
+Thangamayil Jewellery,THANGAMAYL.NS,Medium,Monitor,Jewellery,0.8231029299495825,3.2994515850794492,1145.99853515625,35878.9990234375,No urgent action; monitor with the rest of the portfolio.
