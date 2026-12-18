@@ -1,12 +1,7 @@
 Display Name,Yahoo Ticker,Coordination Priority,Portfolio Bucket,Theme,Weight %,Day Change %,Day P&L,Current Value,Suggested Discussion
-Ind-Swift Laboratories,INDSWFTLAB.NS,High,Positive momentum,Pharma,3.039234180071354,7.2365244169769305,8940.00244140625,132480.0048828125,Strong daily move; watch whether it follows through or simply retraces.
-Fermenta Biotech,FERMENTA.NS,High,Positive momentum,Biotechnology,2.1580672742442406,7.96511251995482,6940.00244140625,94070.00122070312,Strong daily move; watch whether it follows through or simply retraces.
-Sansera Engineering,SANSERA.NS,Medium,Core exposure,Auto Components,6.019509340555297,-0.4533715829714957,-1195.01953125,262389.990234375,Meaningful exposure; keep the thesis and technical structure under review.
-Kwality Pharmaceuticals,KPL.NS,Medium,Core exposure,Pharma,5.681220287901903,4.374873666607759,10380.0,247643.994140625,Strong daily move; watch whether it follows through or simply retraces.
-Shilpa Medicare,SHILPAMED.NS,Medium,Monitor,Pharma,4.5625217866444965,2.615967900565064,5070.007324218727,198880.00488281247,No urgent action; monitor with the rest of the portfolio.
-Anand Rathi Wealth,ANANDRATHI.NS,Medium,Positive momentum,Wealth Management,3.448044085360596,4.028239202657802,5820.0,150300.0,Strong daily move; watch whether it follows through or simply retraces.
-Avalon Technologies,AVALON.NS,Medium,Monitor,Electronics Manufacturing,2.472245371104198,3.104676115398264,3245.00732421875,107765.00244140625,No urgent action; monitor with the rest of the portfolio.
-Jammu & Kashmir Bank,J&KBANK.NS,Medium,Event watch,Banking,1.9527904093970256,-3.640562905585265,-3216.0003662109375,85121.9970703125,Sharp daily weakness; check whether this is event-driven or part of wider sector pressure.
-BLS E-Services,BLSE.NS,Medium,Positive momentum,Digital Services,1.2274624424535991,4.739257330321234,2421.002197265625,53505.00183105469,Strong daily move; watch whether it follows through or simply retraces.
-Titan Biotech,TITANBIO.NS,Medium,Event watch,Biotechnology,1.1861685013115562,-3.8761833965144765,-2084.9990844726562,51705.00183105469,Sharp daily weakness; check whether this is event-driven or part of wider sector pressure.
-Thangamayil Jewellery,THANGAMAYL.NS,Medium,Monitor,Jewellery,0.8231029299495825,3.2994515850794492,1145.99853515625,35878.9990234375,No urgent action; monitor with the rest of the portfolio.
+BLS E-Services,BLSE.NS,High,Positive momentum,Digital Services,1.3269838750037537,7.933834265344308,4244.9981689453125,57750.0,Strong daily move; watch whether it follows through or simply retraces.
+Sansera Engineering,SANSERA.NS,Medium,Core exposure,Auto Components,6.031744886380699,0.04192605271517991,110.009765625,262500.0,Meaningful exposure; keep the thesis and technical structure under review.
+Kwality Pharmaceuticals,KPL.NS,Medium,Core exposure,Pharma,5.597734924151799,-1.6281424810257739,-4031.9970703125,243611.9970703125,Meaningful exposure; keep the thesis and technical structure under review.
+Ind-Swift Laboratories,INDSWFTLAB.NS,Medium,Positive momentum,Pharma,3.1916547227363012,4.846010628446473,6419.9951171875,138900.0,Strong daily move; watch whether it follows through or simply retraces.
+Avalon Technologies,AVALON.NS,Medium,Monitor,Electronics Manufacturing,2.550566409098124,3.0018999538859337,3234.99755859375,111000.0,No urgent action; monitor with the rest of the portfolio.
+Himadri Speciality Chemical,HSCL.NS,Medium,Monitor,Specialty Chemicals,1.9616958567674123,-2.742649941587938,-2407.4981689453125,85372.50366210938,No urgent action; monitor with the rest of the portfolio.
