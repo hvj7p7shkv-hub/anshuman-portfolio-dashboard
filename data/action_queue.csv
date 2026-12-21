@@ -1,15 +1,13 @@
 Display Name,Yahoo Ticker,Coordination Priority,Portfolio Bucket,Theme,Weight %,Day Change %,Day P&L,Current Value,Suggested Discussion
-Paras Defence and Space Technologies,PARAS.NS,High,Positive momentum,Defence,3.721535731891613,8.242569152453383,12259.99755859375,161000.0,Strong daily move; watch whether it follows through or simply retraces.
-Azad Engineering,AZAD.NS,High,Positive momentum,Industrials / Aerospace,3.3170209784251328,5.518589030681165,7505.0048828125,143500.0,Strong daily move; watch whether it follows through or simply retraces.
-Karnataka Bank,KTKBANK.NS,High,Event watch,Banking,3.282348285270863,-7.068064683283771,-10800.003051757812,142000.0,Sharp daily weakness; check whether this is event-driven or part of wider sector pressure.
-Zydus Wellness,ZYDUSWELL.NS,High,Positive momentum,Consumer Staples,2.1360689931572883,6.524492862932285,5659.997558593761,92409.99755859376,Strong daily move; watch whether it follows through or simply retraces.
-Sansera Engineering,SANSERA.NS,Medium,Core exposure,Auto Components,6.108172777343842,0.4065639856127845,1069.9951171875,264250.0,Meaningful exposure; keep the thesis and technical structure under review.
-Kwality Pharmaceuticals,KPL.NS,Medium,Core exposure,Pharma,5.553178535587833,-1.8170249842282327,-4446.005859375,240240.0,Meaningful exposure; keep the thesis and technical structure under review.
-Ind-Swift Laboratories,INDSWFTLAB.NS,Medium,Event watch,Pharma,3.0082029144978577,-4.603425377919567,-6279.99267578125,130140.00244140625,Sharp daily weakness; check whether this is event-driven or part of wider sector pressure.
-Fermenta Biotech,FERMENTA.NS,Medium,Monitor,Biotechnology,2.0826731021331324,-2.7207959268951476,-2520.001220703125,90100.0,No urgent action; monitor with the rest of the portfolio.
-Himadri Speciality Chemical,HSCL.NS,Medium,Monitor,Specialty Chemicals,1.9312690086928215,-2.511591178632877,-2152.496337890625,83550.0,No urgent action; monitor with the rest of the portfolio.
-JBM Auto,JAYBARMARU.NS,Medium,Monitor,Auto Components,1.9026640368405492,-2.5743466370150903,-2175.0011444091797,82312.5,No urgent action; monitor with the rest of the portfolio.
-Jammu & Kashmir Bank,J&KBANK.NS,Medium,Monitor,Banking,1.8993700886658285,-2.623721883831187,-2214.00146484375,82169.99816894531,No urgent action; monitor with the rest of the portfolio.
-Rashi Peripherals,RPTECH.NS,Medium,Event watch,Technology Distribution,1.7058965031900686,-3.0121394608615515,-2291.9970703125,73800.0,Sharp daily weakness; check whether this is event-driven or part of wider sector pressure.
-Rain Industries,RAIN.NS,Medium,Monitor,Materials,1.6950324349934622,-2.5320645495346294,-1904.998779296875,73330.00183105469,No urgent action; monitor with the rest of the portfolio.
-Equitas Small Finance Bank,EQUITASBNK.NS,Medium,Event watch,Banking,1.0750846002720793,-3.245270195953387,-1560.0013732910156,46509.9983215332,Sharp daily weakness; check whether this is event-driven or part of wider sector pressure.
+Paras Defence and Space Technologies,PARAS.NS,High,Positive momentum,Defence,3.728494730574076,8.47115758584418,12600.0,161340.00244140625,Strong daily move; watch whether it follows through or simply retraces.
+Azad Engineering,AZAD.NS,High,Positive momentum,Industrials / Aerospace,3.310211889355578,5.327407319641209,7245.00732421875,143240.00244140625,Strong daily move; watch whether it follows through or simply retraces.
+Karnataka Bank,KTKBANK.NS,High,Event watch,Banking,3.2809783941984576,-7.084421945054176,-10824.996948242188,141975.00610351562,Sharp daily weakness; check whether this is event-driven or part of wider sector pressure.
+Zydus Wellness,ZYDUSWELL.NS,High,Positive momentum,Consumer Staples,2.1189146261062106,5.694527309978392,4940.002441406261,91690.00244140626,Strong daily move; watch whether it follows through or simply retraces.
+Sansera Engineering,SANSERA.NS,Medium,Core exposure,Auto Components,6.090059623685492,0.1329888264710144,350.0,263530.0048828125,Meaningful exposure; keep the thesis and technical structure under review.
+Kwality Pharmaceuticals,KPL.NS,Medium,Core exposure,Pharma,5.548648923580427,-1.873424993375794,-4584.0087890625,240101.9970703125,Meaningful exposure; keep the thesis and technical structure under review.
+Shilpa Medicare,SHILPAMED.NS,Medium,Monitor,Pharma,4.464071513579036,-2.5378430286642217,-5030.004882812477,193169.99511718753,No urgent action; monitor with the rest of the portfolio.
+Ind-Swift Laboratories,INDSWFTLAB.NS,Medium,Event watch,Pharma,3.02134252387319,-4.163607153703552,-5679.99267578125,130740.00244140625,Sharp daily weakness; check whether this is event-driven or part of wider sector pressure.
+Fermenta Biotech,FERMENTA.NS,Medium,Monitor,Biotechnology,2.0770862573546633,-2.958326932945221,-2740.00244140625,89879.99877929688,No urgent action; monitor with the rest of the portfolio.
+Rashi Peripherals,RPTECH.NS,Medium,Monitor,Technology Distribution,1.7125562220231487,-2.609996598355935,-1985.99853515625,74105.99853515625,No urgent action; monitor with the rest of the portfolio.
+Rain Industries,RAIN.NS,Medium,Monitor,Materials,1.6941609982613108,-2.5586536002406235,-1925.0030517578125,73309.99755859375,No urgent action; monitor with the rest of the portfolio.
+Equitas Small Finance Bank,EQUITASBNK.NS,Medium,Event watch,Banking,1.0743629828907082,-3.2868692040527336,-1579.9980163574219,46490.0016784668,Sharp daily weakness; check whether this is event-driven or part of wider sector pressure.
