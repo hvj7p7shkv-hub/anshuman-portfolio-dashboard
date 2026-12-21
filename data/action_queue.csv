@@ -1,7 +1,15 @@
 Display Name,Yahoo Ticker,Coordination Priority,Portfolio Bucket,Theme,Weight %,Day Change %,Day P&L,Current Value,Suggested Discussion
-BLS E-Services,BLSE.NS,High,Positive momentum,Digital Services,1.318705219207003,7.434815841351727,3977.99835205079,57483.000183105476,Strong daily move; watch whether it follows through or simply retraces.
-Sansera Engineering,SANSERA.NS,Medium,Core exposure,Auto Components,6.03755623270149,0.3010841411030363,790.0146484375,263180.0048828125,Meaningful exposure; keep the thesis and technical structure under review.
-Kwality Pharmaceuticals,KPL.NS,Medium,Core exposure,Pharma,5.613289354519582,-1.1944518547743588,-2957.98828125,244686.005859375,Meaningful exposure; keep the thesis and technical structure under review.
-Ind-Swift Laboratories,INDSWFTLAB.NS,Medium,Monitor,Pharma,3.1295819458306875,2.9740263354158136,3939.990234375,136419.9951171875,No urgent action; monitor with the rest of the portfolio.
-Avalon Technologies,AVALON.NS,Medium,Monitor,Electronics Manufacturing,2.5582418327320426,3.479793917361018,3750.0,111515.00244140625,No urgent action; monitor with the rest of the portfolio.
-JBM Auto,JAYBARMARU.NS,Medium,Event watch,Auto Components,1.9382097030773136,-3.906851232537989,-3435.0013732910156,84487.50114440918,Sharp daily weakness; check whether this is event-driven or part of wider sector pressure.
+Paras Defence and Space Technologies,PARAS.NS,High,Positive momentum,Defence,3.721535731891613,8.242569152453383,12259.99755859375,161000.0,Strong daily move; watch whether it follows through or simply retraces.
+Azad Engineering,AZAD.NS,High,Positive momentum,Industrials / Aerospace,3.3170209784251328,5.518589030681165,7505.0048828125,143500.0,Strong daily move; watch whether it follows through or simply retraces.
+Karnataka Bank,KTKBANK.NS,High,Event watch,Banking,3.282348285270863,-7.068064683283771,-10800.003051757812,142000.0,Sharp daily weakness; check whether this is event-driven or part of wider sector pressure.
+Zydus Wellness,ZYDUSWELL.NS,High,Positive momentum,Consumer Staples,2.1360689931572883,6.524492862932285,5659.997558593761,92409.99755859376,Strong daily move; watch whether it follows through or simply retraces.
+Sansera Engineering,SANSERA.NS,Medium,Core exposure,Auto Components,6.108172777343842,0.4065639856127845,1069.9951171875,264250.0,Meaningful exposure; keep the thesis and technical structure under review.
+Kwality Pharmaceuticals,KPL.NS,Medium,Core exposure,Pharma,5.553178535587833,-1.8170249842282327,-4446.005859375,240240.0,Meaningful exposure; keep the thesis and technical structure under review.
+Ind-Swift Laboratories,INDSWFTLAB.NS,Medium,Event watch,Pharma,3.0082029144978577,-4.603425377919567,-6279.99267578125,130140.00244140625,Sharp daily weakness; check whether this is event-driven or part of wider sector pressure.
+Fermenta Biotech,FERMENTA.NS,Medium,Monitor,Biotechnology,2.0826731021331324,-2.7207959268951476,-2520.001220703125,90100.0,No urgent action; monitor with the rest of the portfolio.
+Himadri Speciality Chemical,HSCL.NS,Medium,Monitor,Specialty Chemicals,1.9312690086928215,-2.511591178632877,-2152.496337890625,83550.0,No urgent action; monitor with the rest of the portfolio.
+JBM Auto,JAYBARMARU.NS,Medium,Monitor,Auto Components,1.9026640368405492,-2.5743466370150903,-2175.0011444091797,82312.5,No urgent action; monitor with the rest of the portfolio.
+Jammu & Kashmir Bank,J&KBANK.NS,Medium,Monitor,Banking,1.8993700886658285,-2.623721883831187,-2214.00146484375,82169.99816894531,No urgent action; monitor with the rest of the portfolio.
+Rashi Peripherals,RPTECH.NS,Medium,Event watch,Technology Distribution,1.7058965031900686,-3.0121394608615515,-2291.9970703125,73800.0,Sharp daily weakness; check whether this is event-driven or part of wider sector pressure.
+Rain Industries,RAIN.NS,Medium,Monitor,Materials,1.6950324349934622,-2.5320645495346294,-1904.998779296875,73330.00183105469,No urgent action; monitor with the rest of the portfolio.
+Equitas Small Finance Bank,EQUITASBNK.NS,Medium,Event watch,Banking,1.0750846002720793,-3.245270195953387,-1560.0013732910156,46509.9983215332,Sharp daily weakness; check whether this is event-driven or part of wider sector pressure.
