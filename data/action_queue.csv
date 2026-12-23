@@ -1,13 +1,9 @@
 Display Name,Yahoo Ticker,Coordination Priority,Portfolio Bucket,Theme,Weight %,Day Change %,Day P&L,Current Value,Suggested Discussion
-Vadilal Industries,VADILALIND.NS,High,Positive momentum,Consumer Staples,3.5919289598366344,6.8243103090645185,9870.0,154500.0,Strong daily move; watch whether it follows through or simply retraces.
-Ind-Swift Laboratories,INDSWFTLAB.NS,High,Event watch,Pharma,2.8758680409824704,-5.384734824799597,-7040.00244140625,123700.0,Sharp daily weakness; check whether this is event-driven or part of wider sector pressure.
-Sansera Engineering,SANSERA.NS,Medium,Core exposure,Auto Components,6.067453964251653,-0.9676317507503307,-2550.0,260980.0048828125,Meaningful exposure; keep the thesis and technical structure under review.
-Kwality Pharmaceuticals,KPL.NS,Medium,Core exposure,Pharma,5.504509211334235,-1.3894058573617696,-3335.9912109375,236766.005859375,Meaningful exposure; keep the thesis and technical structure under review.
-Shilpa Medicare,SHILPAMED.NS,Medium,Monitor,Pharma,4.374016331864222,-2.6039202789904348,-5029.992675781273,188140.00244140625,No urgent action; monitor with the rest of the portfolio.
-Karnataka Bank,KTKBANK.NS,Medium,Event watch,Banking,3.179845058629522,-3.662625098420391,-5200.01220703125,136774.99389648438,Sharp daily weakness; check whether this is event-driven or part of wider sector pressure.
-Avalon Technologies,AVALON.NS,Medium,Monitor,Electronics Manufacturing,2.7280061677449097,2.94788332571867,3359.99755859375,117340.00244140625,No urgent action; monitor with the rest of the portfolio.
-Fermenta Biotech,FERMENTA.NS,Medium,Monitor,Biotechnology,2.148880190116642,2.837116193405387,2550.0,92429.99877929688,No urgent action; monitor with the rest of the portfolio.
-Zydus Wellness,ZYDUSWELL.NS,Medium,Event watch,Consumer Staples,2.056350268592559,-3.5336485496079706,-3240.0024414062614,88450.0,Sharp daily weakness; check whether this is event-driven or part of wider sector pressure.
-Rashi Peripherals,RPTECH.NS,Medium,Monitor,Technology Distribution,1.6765590308820306,-2.688037553893141,-1991.9970703125,72114.00146484375,No urgent action; monitor with the rest of the portfolio.
-Rain Industries,RAIN.NS,Medium,Monitor,Materials,1.6572858838575484,-2.762234298079025,-2024.993896484375,71285.00366210938,No urgent action; monitor with the rest of the portfolio.
-BLS E-Services,BLSE.NS,Medium,Event watch,Digital Services,1.2992320820459988,-4.1868117818697925,-2441.9998168945312,55883.99963378906,Sharp daily weakness; check whether this is event-driven or part of wider sector pressure.
+Sansera Engineering,SANSERA.NS,Medium,Core exposure,Auto Components,6.189951497453424,2.3699077461277973,6184.9853515625,267164.990234375,Meaningful exposure; keep the thesis and technical structure under review.
+Kwality Pharmaceuticals,KPL.NS,Medium,Core exposure,Pharma,5.553197428212721,1.2315920101593658,2915.9912109375,239681.9970703125,Meaningful exposure; keep the thesis and technical structure under review.
+Avalon Technologies,AVALON.NS,Medium,Monitor,Electronics Manufacturing,2.8101707172772836,3.3662859364370856,3950.0,121290.00244140625,No urgent action; monitor with the rest of the portfolio.
+Arvind,ARVIND.NS,Medium,Monitor,Textiles / Apparel,2.56504235292843,-2.501102986707393,-2840.00244140625,110709.99755859375,No urgent action; monitor with the rest of the portfolio.
+Jammu & Kashmir Bank,J&KBANK.NS,Medium,Monitor,Banking,1.8408250989163746,-2.768194584681738,-2262.0025634765625,79451.99890136719,No urgent action; monitor with the rest of the portfolio.
+Monarch Networth Capital,MONARCH.NS,Medium,Positive momentum,Capital Markets,1.475635058467589,4.03463111965412,2470.001220703125,63690.00244140625,Strong daily move; watch whether it follows through or simply retraces.
+Titan Biotech,TITANBIO.NS,Medium,Monitor,Biotechnology,1.2111606174353606,3.5045997520526173,1769.9981689453125,52275.0,No urgent action; monitor with the rest of the portfolio.
+Equitas Small Finance Bank,EQUITASBNK.NS,Medium,Positive momentum,Banking,1.1422327597421533,4.493427126265193,2119.9989318847656,49299.99923706055,Strong daily move; watch whether it follows through or simply retraces.
