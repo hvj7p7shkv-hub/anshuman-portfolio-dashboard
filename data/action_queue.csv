@@ -1,9 +1,8 @@
 Display Name,Yahoo Ticker,Coordination Priority,Portfolio Bucket,Theme,Weight %,Day Change %,Day P&L,Current Value,Suggested Discussion
-Sansera Engineering,SANSERA.NS,Medium,Core exposure,Auto Components,6.188971362472611,2.454212875690809,6405.0048828125,267385.009765625,Meaningful exposure; keep the thesis and technical structure under review.
-Kwality Pharmaceuticals,KPL.NS,Medium,Core exposure,Pharma,5.558165188034348,1.4216530784139314,3365.9912109375,240131.9970703125,Meaningful exposure; keep the thesis and technical structure under review.
-Avalon Technologies,AVALON.NS,Medium,Monitor,Electronics Manufacturing,2.7958405994342583,2.9401737925842886,3450.0,120790.00244140625,No urgent action; monitor with the rest of the portfolio.
-Arvind,ARVIND.NS,Medium,Monitor,Textiles / Apparel,2.5569707022545978,-2.71246577086085,-3080.0048828125,110469.9951171875,No urgent action; monitor with the rest of the portfolio.
-Jammu & Kashmir Bank,J&KBANK.NS,Medium,Monitor,Banking,1.841519031656326,-2.636020466652955,-2153.997802734375,79560.00366210938,No urgent action; monitor with the rest of the portfolio.
-Monarch Networth Capital,MONARCH.NS,Medium,Monitor,Capital Markets,1.4656232021763966,3.430251483382585,2100.0,63320.001220703125,No urgent action; monitor with the rest of the portfolio.
-Titan Biotech,TITANBIO.NS,Medium,Monitor,Biotechnology,1.214485869425657,3.890696498663182,1964.996337890625,52469.99816894531,No urgent action; monitor with the rest of the portfolio.
-Equitas Small Finance Bank,EQUITASBNK.NS,Medium,Positive momentum,Banking,1.139260492885569,4.323867957464911,2040.0009155273438,49220.001220703125,Strong daily move; watch whether it follows through or simply retraces.
+Sansera Engineering,SANSERA.NS,Medium,Core exposure,Auto Components,6.28453968555735,0.9331095708672965,2494.9951171875,269880.0048828125,Meaningful exposure; keep the thesis and technical structure under review.
+Kwality Pharmaceuticals,KPL.NS,Medium,Core exposure,Pharma,5.564011170266105,-0.49722409141310653,-1193.994140625,238938.0029296875,Meaningful exposure; keep the thesis and technical structure under review.
+Paras Defence and Space Technologies,PARAS.NS,Medium,Monitor,Defence,3.6743645856898453,-2.7188640928444863,-4409.99755859375,157790.00244140625,No urgent action; monitor with the rest of the portfolio.
+Tanfac Industries,TANFACIND.NS,Medium,Monitor,Specialty Chemicals,3.589019792174359,-2.521632946087138,-3987.00439453125,154125.0,No urgent action; monitor with the rest of the portfolio.
+Fermenta Biotech,FERMENTA.NS,Medium,Event watch,Biotechnology,2.0950794165972733,-3.0913411732345297,-2870.0012207031364,89970.00122070312,Sharp daily weakness; check whether this is event-driven or part of wider sector pressure.
+Jammu & Kashmir Bank,J&KBANK.NS,Medium,Monitor,Banking,1.921269457544804,3.702856845637914,2945.9930419921875,82505.99670410156,No urgent action; monitor with the rest of the portfolio.
+Ujjivan Small Finance Bank,UJJIVANSFB.NS,Medium,Positive momentum,Banking,1.8568592856870847,4.031313962434435,3090.002059936534,79739.99977111816,Strong daily move; watch whether it follows through or simply retraces.
