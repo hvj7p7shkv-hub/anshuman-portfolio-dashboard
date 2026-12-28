@@ -1,8 +1,12 @@
 Display Name,Yahoo Ticker,Coordination Priority,Portfolio Bucket,Theme,Weight %,Day Change %,Day P&L,Current Value,Suggested Discussion
-Sansera Engineering,SANSERA.NS,Medium,Core exposure,Auto Components,6.280703848728367,0.8508330373472095,2275.0,269660.009765625,Meaningful exposure; keep the thesis and technical structure under review.
-Kwality Pharmaceuticals,KPL.NS,Medium,Core exposure,Pharma,5.564732289531606,-0.5047211888041803,-1211.9970703125,238920.0,Meaningful exposure; keep the thesis and technical structure under review.
-Paras Defence and Space Technologies,PARAS.NS,Medium,Monitor,Defence,3.673021438385795,-2.7743526510480843,-4500.0,157700.0,No urgent action; monitor with the rest of the portfolio.
-Tanfac Industries,TANFACIND.NS,Medium,Monitor,Specialty Chemicals,3.5780167054969434,-2.8403929318734034,-4491.002197265625,153621.00219726562,No urgent action; monitor with the rest of the portfolio.
-Fermenta Biotech,FERMENTA.NS,Medium,Event watch,Biotechnology,2.0957416901857013,-3.0805725839079035,-2860.0036621093864,89979.99877929688,Sharp daily weakness; check whether this is event-driven or part of wider sector pressure.
-Jammu & Kashmir Bank,J&KBANK.NS,Medium,Monitor,Banking,1.9240389273365015,3.831060587056001,3047.991943359375,82607.99560546875,No urgent action; monitor with the rest of the portfolio.
-Ujjivan Small Finance Bank,UJJIVANSFB.NS,Medium,Positive momentum,Banking,1.8603841939826595,4.207439510918487,3225.00228881837,79875.0,Strong daily move; watch whether it follows through or simply retraces.
+Avalon Technologies,AVALON.NS,High,Event watch,Electronics Manufacturing,2.595897182385008,-6.941692373973895,-8244.9951171875,110530.0048828125,Sharp daily weakness; check whether this is event-driven or part of wider sector pressure.
+Sansera Engineering,SANSERA.NS,Medium,Core exposure,Auto Components,6.282244470194387,-0.8047242648756336,-2170.01953125,267489.990234375,Meaningful exposure; keep the thesis and technical structure under review.
+Kwality Pharmaceuticals,KPL.NS,Medium,Core exposure,Pharma,5.38282834819391,-4.070821136520597,-9726.005859375,229193.994140625,Sharp daily weakness; check whether this is event-driven or part of wider sector pressure.
+Shilpa Medicare,SHILPAMED.NS,Medium,Monitor,Pharma,4.645042384208043,3.522640608643024,6730.004882812477,197780.00488281247,No urgent action; monitor with the rest of the portfolio.
+Paras Defence and Space Technologies,PARAS.NS,Medium,Event watch,Defence,3.554122101976754,-4.0393120590916265,-6369.9951171875,151330.0048828125,Sharp daily weakness; check whether this is event-driven or part of wider sector pressure.
+Azad Engineering,AZAD.NS,Medium,Event watch,Industrials / Aerospace,3.137012201741101,-4.072110905488346,-5670.00732421875,133569.9951171875,Sharp daily weakness; check whether this is event-driven or part of wider sector pressure.
+Ind-Swift Laboratories,INDSWFTLAB.NS,Medium,Event watch,Pharma,2.723425473932416,-4.481056376776149,-5440.00244140625,115959.99755859375,Sharp daily weakness; check whether this is event-driven or part of wider sector pressure.
+Fermenta Biotech,FERMENTA.NS,Medium,Event watch,Biotechnology,2.0402205866334104,-3.456320961085979,-3109.99755859375,86870.00122070312,Sharp daily weakness; check whether this is event-driven or part of wider sector pressure.
+JBM Auto,JAYBARMARU.NS,Medium,Positive momentum,Auto Components,1.997476237938221,4.180067170914636,3412.5022888183594,85050.00114440918,Strong daily move; watch whether it follows through or simply retraces.
+BLS E-Services,BLSE.NS,Medium,Event watch,Digital Services,1.2432263539536268,-3.145238751730828,-1718.9987182617188,52934.999084472656,Sharp daily weakness; check whether this is event-driven or part of wider sector pressure.
+Equitas Small Finance Bank,EQUITASBNK.NS,Medium,Monitor,Banking,1.141884670761178,-2.5846542165321895,-1290.0009155273438,48619.998931884766,No urgent action; monitor with the rest of the portfolio.
