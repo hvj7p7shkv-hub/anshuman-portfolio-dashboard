@@ -1,10 +1,11 @@
 Display Name,Yahoo Ticker,Coordination Priority,Portfolio Bucket,Theme,Weight %,Day Change %,Day P&L,Current Value,Suggested Discussion
-Kwality Pharmaceuticals,KPL.NS,High,Core exposure,Pharma,5.294178764076986,9.060397423521383,18624.0087890625,224178.0029296875,Strong daily move; watch whether it follows through or simply retraces.
-Ind-Swift Laboratories,INDSWFTLAB.NS,High,Positive momentum,Pharma,2.7885726794915033,6.282632657797027,6980.0048828125,118080.0048828125,Strong daily move; watch whether it follows through or simply retraces.
-Himadri Speciality Chemical,HSCL.NS,High,Positive momentum,Specialty Chemicals,2.008360326856693,5.4398362164696845,4387.5,85042.50183105469,Strong daily move; watch whether it follows through or simply retraces.
-R R Kabel,RRKABEL.NS,High,Positive momentum,Electricals,1.8579856579166534,5.490749916504267,4095.001220703125,78675.0,Strong daily move; watch whether it follows through or simply retraces.
-Rashi Peripherals,RPTECH.NS,High,Positive momentum,Technology Distribution,1.7539101911086288,6.532405785285911,4554.00146484375,74268.0029296875,Strong daily move; watch whether it follows through or simply retraces.
-Sansera Engineering,SANSERA.NS,Medium,Core exposure,Auto Components,6.478920448032395,-0.4463412438764358,-1230.0048828125,274344.9951171875,Meaningful exposure; keep the thesis and technical structure under review.
-Tanfac Industries,TANFACIND.NS,Medium,Positive momentum,Specialty Chemicals,3.518447477761151,4.0608482275019675,5813.997802734375,148986.00219726562,Strong daily move; watch whether it follows through or simply retraces.
-Tata Technologies,TATATECH.NS,Medium,Monitor,Engineering Services,3.1073881403351615,3.070662227155019,3920.00732421875,131580.0048828125,No urgent action; monitor with the rest of the portfolio.
-Arvind,ARVIND.NS,Medium,Positive momentum,Textiles / Apparel,2.614522880862471,4.571646986522349,4840.00244140625,110709.99755859375,Strong daily move; watch whether it follows through or simply retraces.
+Fermenta Biotech,FERMENTA.NS,High,Positive momentum,Biotechnology,2.0999863995612724,5.628470485854131,4759.99755859375,89329.99877929688,Strong daily move; watch whether it follows through or simply retraces.
+Sansera Engineering,SANSERA.NS,Medium,Core exposure,Auto Components,6.35073697071356,-1.5290948228873669,-4194.9951171875,270150.0,Meaningful exposure; keep the thesis and technical structure under review.
+Kwality Pharmaceuticals,KPL.NS,Medium,Core exposure,Pharma,5.474963075116248,3.8888752757878065,8718.0029296875,232896.005859375,Meaningful exposure; keep the thesis and technical structure under review.
+Tanfac Industries,TANFACIND.NS,Medium,Monitor,Specialty Chemicals,3.6412891194473564,3.9658102842724974,5908.502197265625,154894.50439453125,No urgent action; monitor with the rest of the portfolio.
+Shyam Metalics and Energy,SHYAMMETL.NS,Medium,Event watch,Metals,2.787836064636868,-4.639751713141438,-5769.9951171875,118590.00244140625,Sharp daily weakness; check whether this is event-driven or part of wider sector pressure.
+India Nippon Electricals,INDNIPPON.NS,Medium,Monitor,Auto Components,2.6119947040949643,2.5946422517024503,2809.99755859375,111109.99755859375,No urgent action; monitor with the rest of the portfolio.
+JBM Auto,JAYBARMARU.NS,Medium,Monitor,Auto Components,2.0945795988386506,3.3043504797893863,2850.002288818349,89100.00228881834,No urgent action; monitor with the rest of the portfolio.
+Zydus Wellness,ZYDUSWELL.NS,Medium,Monitor,Consumer Staples,2.066369719510353,3.9744469618657963,3359.9975585937386,87900.0,No urgent action; monitor with the rest of the portfolio.
+Monarch Networth Capital,MONARCH.NS,Medium,Monitor,Capital Markets,1.4814860323773198,3.2437724444679183,1979.998779296875,63020.001220703125,No urgent action; monitor with the rest of the portfolio.
+Titan Biotech,TITANBIO.NS,Medium,Monitor,Biotechnology,1.1772313028509407,3.183439560856227,1545.0027465820312,50077.500915527344,No urgent action; monitor with the rest of the portfolio.
